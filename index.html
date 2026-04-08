@@ -27,7 +27,7 @@
 
 <a class="btn primary" id="import-btn" href="#">添加到快捷指令</a>
 <br>
-<a class="btn secondary" href="午餐补剂.shortcut" download>下载 .shortcut 文件</a>
+<a class="btn secondary" href="supplement.shortcut" download>下载 .shortcut 文件</a>
 
 <p class="note">
   首次使用需要在 iPhone 设置中开启：<br>
@@ -36,7 +36,7 @@
 
 <script>
   const rawUrl = encodeURIComponent(
-    "https://raw.githubusercontent.com/ericismyeldestson/supplement-reminder/main/%E5%8D%88%E9%A4%90%E8%A1%A5%E5%89%82.shortcut"
+    "https://raw.githubusercontent.com/ericismyeldestson/supplement-reminder/master/supplement.shortcut"
   );
   document.getElementById("import-btn").href =
     "shortcuts://import-shortcut?url=" + rawUrl + "&name=%E5%8D%88%E9%A4%90%E8%A1%A5%E5%89%82";
