@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>午餐补剂提醒 - iOS 快捷指令</title>
+<style>
+  body { font-family: -apple-system, sans-serif; max-width: 480px; margin: 60px auto; padding: 20px; text-align: center; }
+  h1 { font-size: 1.5em; }
+  .btn { display: inline-block; margin: 16px 8px; padding: 14px 28px; border-radius: 12px; font-size: 1.1em; text-decoration: none; }
+  .primary { background: #007AFF; color: #fff; }
+  .secondary { background: #f0f0f0; color: #333; }
+  .note { font-size: 0.85em; color: #888; margin-top: 24px; }
+  ul { text-align: left; display: inline-block; }
+</style>
+</head>
+<body>
+<h1>💊 午餐补剂提醒</h1>
+<p>iOS 快捷指令 — 每日自动判断是否该服锌</p>
+
+<h3>功能</h3>
+<ul>
+  <li>午餐时提醒：D3+K2、CoQ10、维C+槲皮素、镁</li>
+  <li>智能判断锌（隔天）：根据上次服用日期自动计算</li>
+  <li>记录服锌日期到 iCloud Drive</li>
+</ul>
+
+<a class="btn primary" id="import-btn" href="#">添加到快捷指令</a>
+<br>
+<a class="btn secondary" href="午餐补剂.shortcut" download>下载 .shortcut 文件</a>
+
+<p class="note">
+  首次使用需要在 iPhone 设置中开启：<br>
+  <strong>设置 → 快捷指令 → 允许不受信任的快捷指令</strong>
+</p>
+
+<script>
+  const rawUrl = encodeURIComponent(
+    "https://raw.githubusercontent.com/ericismyeldestson/supplement-reminder/main/%E5%8D%88%E9%A4%90%E8%A1%A5%E5%89%82.shortcut"
+  );
+  document.getElementById("import-btn").href =
+    "shortcuts://import-shortcut?url=" + rawUrl + "&name=%E5%8D%88%E9%A4%90%E8%A1%A5%E5%89%82";
+</script>
+</body>
+</html>
